@@ -11,6 +11,5 @@ class Solution:
                 count += 1
             else:  # else the num is diff from our candidate, reduce the vote by -1.
                 count -= 1
-            print(candidate, count)
 
         return candidate
