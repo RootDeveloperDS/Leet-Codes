@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0169-majority-element](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0169-majority-element/) | Easy |
 | [0198-house-robber](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0198-house-robber/) | Medium |
+| [0200-number-of-islands](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0200-number-of-islands/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0905-sort-array-by-parity](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0905-sort-array-by-parity/) | Easy |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0074-search-a-2d-matrix](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0074-search-a-2d-matrix/) | Medium |
+| [0200-number-of-islands](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0200-number-of-islands/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -160,4 +162,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0169-majority-element/) | Easy |
+## Depth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0200-number-of-islands](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0200-number-of-islands/) | Medium |
+## Breadth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0200-number-of-islands](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0200-number-of-islands/) | Medium |
+## Union-Find
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0200-number-of-islands](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0200-number-of-islands/) | Medium |
 <!---LeetCode Topics End-->
