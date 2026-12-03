@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/1352-product-of-the-last-k-numbers) |
+| [2806-account-balance-after-rounded-purchase](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/2806-account-balance-after-rounded-purchase/) | Easy |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 | [3360-stone-removal-game](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/3360-stone-removal-game/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/3411-maximum-subarray-with-equal-products) |
