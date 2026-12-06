@@ -7,6 +7,9 @@
 
 class Solution:
     def lowestCommonAncestor(self, root: 'TreeNode', p: 'TreeNode', q: 'TreeNode') -> 'TreeNode':
+        '''
+        # 1-. ITERATIVE O(1) space
+
         temp = root
         while temp:
             # Go right (the split happens deeper on the right).
@@ -19,6 +22,19 @@ class Solution:
                 break
         
         return temp
+        '''
+
+        # 2-. RECURSIVE O(H) space
+
+        # check if both are greater than curr node val
+        if p.val > root.val and q.val > root.val:
+            return self.lowestCommonAncestor(root.right,p,q)
+
+        # check if both are less than root value
+        if p.val < root.val and q.val < root.val:
+            return self.lowestCommonAncestor(root.left,p,q)
+
+        return root
 
         
         
