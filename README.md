@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3360-stone-removal-game](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/3360-stone-removal-game/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3536-maximum-product-of-two-digits](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/3536-maximum-product-of-two-digits/) | Easy |
+| [3894-traffic-signal-color](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/3894-traffic-signal-color/) | Easy |
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2243-calculate-digit-sum-of-a-string](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3295-report-spam-message](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/3295-report-spam-message/) | Medium |
+| [3894-traffic-signal-color](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/3894-traffic-signal-color/) | Easy |
 | [4030-check-ascii-palindromic](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/4030-check-ascii-palindromic/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -118,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2243-calculate-digit-sum-of-a-string](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/3360-stone-removal-game/) | Easy |
 | [3379-transformed-array](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/3379-transformed-array/) | Easy |
+| [3894-traffic-signal-color](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/3894-traffic-signal-color/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
