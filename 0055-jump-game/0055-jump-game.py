@@ -11,11 +11,12 @@ class Solution:
 
             # for rock i, check the farthest we can reach, i.e. eg, at rock 0, we can jump farthes t possible is 0+i, and so on for each index.
             max_jump_from_now = i + nums[i]  # Rock i + label_distance
-            farthest = max(farthest, max_jump_from_now) # update the farthest possible is large value.
+            farthest = max(
+                farthest, max_jump_from_now
+            )  # update the farthest possible is large value.
 
             # [OPTIONAL] optimissation, if we can reach the farthest now, return TRUE now only , instead of checking next stones.
-            if farthest >= len(nums) - 1: return True
+            if farthest >= len(nums) - 1:
+                return True
 
         return True
-
-
