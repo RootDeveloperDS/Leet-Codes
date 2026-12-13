@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0342-power-of-four](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0342-power-of-four/) | Easy |
 | [0365-water-and-jug-problem](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0365-water-and-jug-problem/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -248,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0342-power-of-four](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0342-power-of-four/) | Easy |
 | [4030-check-ascii-palindromic](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/4030-check-ascii-palindromic/) | Easy |
 ## Bézout's Lemma
 | Problem Name | Difficulty |
@@ -269,4 +271,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0042-trapping-rain-water/) | Hard |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0342-power-of-four](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0342-power-of-four/) | Easy |
 <!---LeetCode Topics End-->
