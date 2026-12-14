@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1748-sum-of-unique-elements](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1855-maximum-distance-between-a-pair-of-values/) | Medium |
 | [2161-partition-array-according-to-given-pivot](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
+| [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3295-report-spam-message](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/3295-report-spam-message/) | Medium |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0704-binary-search/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1855-maximum-distance-between-a-pair-of-values/) | Medium |
+| [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -202,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0169-majority-element/) | Easy |
 | [0912-sort-an-array](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0912-sort-an-array/) | Medium |
 | [1748-sum-of-unique-elements](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1748-sum-of-unique-elements/) | Easy |
+| [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
