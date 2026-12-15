@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0905-sort-array-by-parity](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0912-sort-an-array](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0912-sort-an-array/) | Medium |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
+| [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1299-replace-elements-with-greatest-element-on-right-side/) | Easy |
 | [1324-print-words-vertically](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1324-print-words-vertically/) | Medium |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
 | [1352-product-of-the-last-k-numbers](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/1352-product-of-the-last-k-numbers) |
