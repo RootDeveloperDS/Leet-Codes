@@ -110,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [3110-score-of-a-string](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/3110-score-of-a-string/) | Easy |
 | [3295-report-spam-message](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/3295-report-spam-message/) | Medium |
 | [3894-traffic-signal-color](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/3894-traffic-signal-color/) | Easy |
 | [4030-check-ascii-palindromic](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/4030-check-ascii-palindromic/) | Easy |
