@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1534-count-good-triplets](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1534-count-good-triplets/) | Easy |
 | [1748-sum-of-unique-elements](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1855-maximum-distance-between-a-pair-of-values/) | Medium |
+| [1929-concatenation-of-array](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1929-concatenation-of-array/) | Easy |
 | [2161-partition-array-according-to-given-pivot](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -134,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1324-print-words-vertically](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1324-print-words-vertically/) | Medium |
+| [1929-concatenation-of-array](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1929-concatenation-of-array/) | Easy |
 | [2161-partition-array-according-to-given-pivot](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/3360-stone-removal-game/) | Easy |
