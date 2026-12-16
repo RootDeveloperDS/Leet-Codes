@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0015-3sum](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0015-3sum/) | Medium |
 | [0042-trapping-rain-water](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0042-trapping-rain-water/) | Hard |
+| [0049-group-anagrams](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0049-group-anagrams/) | Medium |
 | [0055-jump-game](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0055-jump-game/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0075-sort-colors](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0075-sort-colors/) | Medium |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0015-3sum](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0015-3sum/) | Medium |
+| [0049-group-anagrams](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0049-group-anagrams/) | Medium |
 | [0075-sort-colors](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0075-sort-colors/) | Medium |
 | [0169-majority-element](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0169-majority-element/) | Easy |
 | [0215-kth-largest-element-in-an-array](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
@@ -105,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0049-group-anagrams](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0049-group-anagrams/) | Medium |
 | [0392-is-subsequence](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0392-is-subsequence/) | Easy |
 | [1324-print-words-vertically](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1324-print-words-vertically/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -227,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0049-group-anagrams](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0049-group-anagrams/) | Medium |
 | [0169-majority-element](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0217-contains-duplicate/) | Easy |
 | [0268-missing-number](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0268-missing-number/) | Easy |
