@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0015-3sum](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0015-3sum/) | Medium |
 | [0042-trapping-rain-water](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0042-trapping-rain-water/) | Hard |
 | [0055-jump-game](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0055-jump-game/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0074-search-a-2d-matrix/) | Medium |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0015-3sum](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0015-3sum/) | Medium |
 | [0075-sort-colors](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0075-sort-colors/) | Medium |
 | [0169-majority-element](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0169-majority-element/) | Easy |
 | [0215-kth-largest-element-in-an-array](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
@@ -117,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0015-3sum](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0015-3sum/) | Medium |
 | [0042-trapping-rain-water](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0042-trapping-rain-water/) | Hard |
 | [0075-sort-colors](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0075-sort-colors/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
