@@ -26,5 +26,5 @@ class Solution:
 
         return True
 
-# T(N) = O(N)
+# T(N) = O(N) since board is const, both are technically O(1)
 # S(N) = O(N)
