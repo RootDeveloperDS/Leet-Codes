@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
+| [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/3264-final-array-state-after-k-multiplication-operations-i/) | Easy |
 | [3295-report-spam-message](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/3295-report-spam-message/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/3364-minimum-positive-sum-subarray) |
 | [3379-transformed-array](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/3379-transformed-array/) | Easy |
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2806-account-balance-after-rounded-purchase](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/2806-account-balance-after-rounded-purchase/) | Easy |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 | [3099-harshad-number](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/3099-harshad-number/) | Easy |
+| [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/3264-final-array-state-after-k-multiplication-operations-i/) | Easy |
 | [3360-stone-removal-game](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/3360-stone-removal-game/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3536-maximum-product-of-two-digits](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/3536-maximum-product-of-two-digits/) | Easy |
@@ -161,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1929-concatenation-of-array](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1929-concatenation-of-array/) | Easy |
 | [2161-partition-array-according-to-given-pivot](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/3264-final-array-state-after-k-multiplication-operations-i/) | Easy |
 | [3360-stone-removal-game](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/3360-stone-removal-game/) | Easy |
 | [3379-transformed-array](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/3379-transformed-array/) | Easy |
 | [3894-traffic-signal-color](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/3894-traffic-signal-color/) | Easy |
@@ -222,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0912-sort-an-array](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0912-sort-an-array/) | Medium |
+| [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/3264-final-array-state-after-k-multiplication-operations-i/) | Easy |
 ## Merge Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
