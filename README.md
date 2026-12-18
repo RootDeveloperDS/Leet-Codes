@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0025-reverse-nodes-in-k-group](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0025-reverse-nodes-in-k-group/) | Hard |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 ## Math
 | Problem Name | Difficulty |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1323-maximum-69-number](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1323-maximum-69-number/) | Easy |
 | [1352-product-of-the-last-k-numbers](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/1352-product-of-the-last-k-numbers) |
