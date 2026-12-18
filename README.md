@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1323-maximum-69-number](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1323-maximum-69-number/) | Easy |
 | [1352-product-of-the-last-k-numbers](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/1352-product-of-the-last-k-numbers) |
+| [2481-minimum-cuts-to-divide-a-circle](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/2481-minimum-cuts-to-divide-a-circle/) | Easy |
 | [2806-account-balance-after-rounded-purchase](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/2806-account-balance-after-rounded-purchase/) | Easy |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 | [3360-stone-removal-game](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/3360-stone-removal-game/) | Easy |
@@ -327,4 +328,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0025-reverse-nodes-in-k-group](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0025-reverse-nodes-in-k-group/) | Hard |
 | [0342-power-of-four](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0342-power-of-four/) | Easy |
+## Geometry
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2481-minimum-cuts-to-divide-a-circle](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/2481-minimum-cuts-to-divide-a-circle/) | Easy |
 <!---LeetCode Topics End-->
