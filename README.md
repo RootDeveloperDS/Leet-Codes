@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1748-sum-of-unique-elements](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1855-maximum-distance-between-a-pair-of-values/) | Medium |
 | [1929-concatenation-of-array](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1929-concatenation-of-array/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2161-partition-array-according-to-given-pivot](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -130,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1324-print-words-vertically](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1324-print-words-vertically/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1844-replace-all-digits-with-characters](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1844-replace-all-digits-with-characters/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
@@ -148,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0905-sort-array-by-parity](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0905-sort-array-by-parity/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1855-maximum-distance-between-a-pair-of-values/) | Medium |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2161-partition-array-according-to-given-pivot](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
 | [4030-check-ascii-palindromic](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/4030-check-ascii-palindromic/) | Easy |
 ## Binary Search
