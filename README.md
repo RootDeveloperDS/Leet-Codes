@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0704-binary-search](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0704-binary-search/) | Easy |
+| [0875-koko-eating-bananas](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0875-koko-eating-bananas/) | Medium |
 | [0896-monotonic-array](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0896-monotonic-array/) | Easy |
 | [0905-sort-array-by-parity](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0912-sort-an-array](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0912-sort-an-array/) | Medium |
@@ -152,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0268-missing-number](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0268-missing-number/) | Easy |
 | [0704-binary-search](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0704-binary-search/) | Easy |
+| [0875-koko-eating-bananas](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0875-koko-eating-bananas/) | Medium |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1855-maximum-distance-between-a-pair-of-values/) | Medium |
