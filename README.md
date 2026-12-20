@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1323-maximum-69-number](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1323-maximum-69-number/) | Easy |
 | [1352-product-of-the-last-k-numbers](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/1352-product-of-the-last-k-numbers) |
+| [2165-smallest-value-of-the-rearranged-number](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/2165-smallest-value-of-the-rearranged-number/) | Medium |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/2481-minimum-cuts-to-divide-a-circle/) | Easy |
 | [2806-account-balance-after-rounded-purchase](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/2806-account-balance-after-rounded-purchase/) | Easy |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0905-sort-array-by-parity](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0912-sort-an-array](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0912-sort-an-array/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [2165-smallest-value-of-the-rearranged-number](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/2165-smallest-value-of-the-rearranged-number/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3536-maximum-product-of-two-digits](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/3536-maximum-product-of-two-digits/) | Easy |
 ## String
