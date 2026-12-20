@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1929-concatenation-of-array](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1929-concatenation-of-array/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2161-partition-array-according-to-given-pivot](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
+| [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/2455-average-value-of-even-numbers-that-are-divisible-by-three/) | Easy |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1323-maximum-69-number](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1323-maximum-69-number/) | Easy |
 | [1352-product-of-the-last-k-numbers](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/1352-product-of-the-last-k-numbers) |
 | [2165-smallest-value-of-the-rearranged-number](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/2165-smallest-value-of-the-rearranged-number/) | Medium |
+| [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/2455-average-value-of-even-numbers-that-are-divisible-by-three/) | Easy |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/2481-minimum-cuts-to-divide-a-circle/) | Easy |
 | [2806-account-balance-after-rounded-purchase](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/2806-account-balance-after-rounded-purchase/) | Easy |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
