@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
+| [1227-airplane-seat-assignment-probability](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1227-airplane-seat-assignment-probability/) | Medium |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1323-maximum-69-number](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1323-maximum-69-number/) | Easy |
@@ -203,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0198-house-robber/) | Medium |
 | [0392-is-subsequence](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0392-is-subsequence/) | Easy |
+| [1227-airplane-seat-assignment-probability](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1227-airplane-seat-assignment-probability/) | Medium |
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -349,4 +351,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/2481-minimum-cuts-to-divide-a-circle/) | Easy |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1227-airplane-seat-assignment-probability](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1227-airplane-seat-assignment-probability/) | Medium |
+## Probability and Statistics
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1227-airplane-seat-assignment-probability](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1227-airplane-seat-assignment-probability/) | Medium |
 <!---LeetCode Topics End-->
