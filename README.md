@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0238-product-of-array-except-self](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0268-missing-number](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0268-missing-number/) | Easy |
+| [0287-find-the-duplicate-number](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -156,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0042-trapping-rain-water/) | Hard |
 | [0075-sort-colors](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0075-sort-colors/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+| [0287-find-the-duplicate-number](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0392-is-subsequence](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0392-is-subsequence/) | Easy |
 | [0905-sort-array-by-parity](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0905-sort-array-by-parity/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -171,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0154-find-minimum-in-rotated-sorted-array-ii/) | Hard |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0268-missing-number](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0268-missing-number/) | Easy |
+| [0287-find-the-duplicate-number](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0704-binary-search](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0704-binary-search/) | Easy |
 | [0875-koko-eating-bananas](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0875-koko-eating-bananas/) | Medium |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
@@ -331,6 +334,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0268-missing-number](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0268-missing-number/) | Easy |
+| [0287-find-the-duplicate-number](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0342-power-of-four](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0342-power-of-four/) | Easy |
 | [4030-check-ascii-palindromic](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/4030-check-ascii-palindromic/) | Easy |
 ## Bézout's Lemma
@@ -378,4 +382,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3477-fruits-into-baskets-ii](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/3477-fruits-into-baskets-ii/) | Easy |
+## Pigeonhole Principle
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0287-find-the-duplicate-number](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0287-find-the-duplicate-number/) | Medium |
+## Floyd's Cycle Finding Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0287-find-the-duplicate-number](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0287-find-the-duplicate-number/) | Medium |
 <!---LeetCode Topics End-->
