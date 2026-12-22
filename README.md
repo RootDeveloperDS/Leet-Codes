@@ -143,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0392-is-subsequence/) | Easy |
 | [1324-print-words-vertically](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1324-print-words-vertically/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1758-minimum-changes-to-make-alternating-binary-string](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1758-minimum-changes-to-make-alternating-binary-string/) | Easy |
 | [1784-check-if-binary-string-has-at-most-one-segment-of-ones](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1784-check-if-binary-string-has-at-most-one-segment-of-ones/) | Easy |
 | [1796-second-largest-digit-in-a-string](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1844-replace-all-digits-with-characters/) | Easy |
