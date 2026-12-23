@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0025-reverse-nodes-in-k-group](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0025-reverse-nodes-in-k-group/) | Hard |
 | [0141-linked-list-cycle](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0141-linked-list-cycle/) | Easy |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
@@ -163,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0015-3sum](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0015-3sum/) | Medium |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0042-trapping-rain-water](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0042-trapping-rain-water/) | Hard |
 | [0075-sort-colors](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0075-sort-colors/) | Medium |
 | [0141-linked-list-cycle](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0141-linked-list-cycle/) | Easy |
