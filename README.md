@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0268-missing-number](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0268-missing-number/) | Easy |
+| [0319-bulb-switcher](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0319-bulb-switcher/) | Medium |
 | [0342-power-of-four](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0342-power-of-four/) | Easy |
 | [0365-water-and-jug-problem](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0365-water-and-jug-problem/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -391,6 +392,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0319-bulb-switcher](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0319-bulb-switcher/) | Medium |
 | [1227-airplane-seat-assignment-probability](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1227-airplane-seat-assignment-probability/) | Medium |
 ## Probability and Statistics
 | Problem Name | Difficulty |
