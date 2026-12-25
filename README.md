@@ -84,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1323-maximum-69-number](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1323-maximum-69-number/) | Easy |
 | [1352-product-of-the-last-k-numbers](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/1352-product-of-the-last-k-numbers) |
 | [2165-smallest-value-of-the-rearranged-number](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/2165-smallest-value-of-the-rearranged-number/) | Medium |
+| [2396-strictly-palindromic-number](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/2396-strictly-palindromic-number/) | Medium |
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/2455-average-value-of-even-numbers-that-are-divisible-by-three/) | Easy |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/2481-minimum-cuts-to-divide-a-circle/) | Easy |
 | [2652-sum-multiples](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/2652-sum-multiples/) | Easy |
@@ -179,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1855-maximum-distance-between-a-pair-of-values/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2161-partition-array-according-to-given-pivot](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
+| [2396-strictly-palindromic-number](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/2396-strictly-palindromic-number/) | Medium |
 | [4030-check-ascii-palindromic](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/4030-check-ascii-palindromic/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
@@ -394,6 +396,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0319-bulb-switcher](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0319-bulb-switcher/) | Medium |
 | [1227-airplane-seat-assignment-probability](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1227-airplane-seat-assignment-probability/) | Medium |
+| [2396-strictly-palindromic-number](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/2396-strictly-palindromic-number/) | Medium |
 ## Probability and Statistics
 | Problem Name | Difficulty |
 | ------- | ------- |
