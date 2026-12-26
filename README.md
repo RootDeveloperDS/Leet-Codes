@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3379-transformed-array](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/3379-transformed-array/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3477-fruits-into-baskets-ii](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/3477-fruits-into-baskets-ii/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -143,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2567-minimum-score-by-changing-two-elements](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3536-maximum-product-of-two-digits](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/3536-maximum-product-of-two-digits/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -214,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3360-stone-removal-game](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/3360-stone-removal-game/) | Easy |
 | [3379-transformed-array](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/3379-transformed-array/) | Easy |
 | [3477-fruits-into-baskets-ii](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/3477-fruits-into-baskets-ii/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3894-traffic-signal-color](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/3894-traffic-signal-color/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
@@ -316,6 +319,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1796-second-largest-digit-in-a-string](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [3295-report-spam-message](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/3295-report-spam-message/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Boyer–Moore Majority Vote Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
