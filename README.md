@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/2455-average-value-of-even-numbers-that-are-divisible-by-three/) | Easy |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [2942-find-words-containing-character](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/2942-find-words-containing-character/) | Easy |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/3264-final-array-state-after-k-multiplication-operations-i/) | Easy |
 | [3295-report-spam-message](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/3295-report-spam-message/) | Medium |
@@ -167,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [2942-find-words-containing-character](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/2942-find-words-containing-character/) | Easy |
 | [3110-score-of-a-string](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/3110-score-of-a-string/) | Easy |
 | [3295-report-spam-message](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/3295-report-spam-message/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
