@@ -155,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0345-reverse-vowels-of-a-string](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0392-is-subsequence](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0392-is-subsequence/) | Easy |
+| [0709-to-lower-case](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0709-to-lower-case/) | Easy |
 | [1324-print-words-vertically](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1324-print-words-vertically/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1662-check-if-two-string-arrays-are-equivalent/) | Easy |
