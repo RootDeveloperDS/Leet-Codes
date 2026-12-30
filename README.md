@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0043-multiply-strings](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0043-multiply-strings/) | Medium |
 | [0268-missing-number](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0268-missing-number/) | Easy |
 | [0319-bulb-switcher](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0319-bulb-switcher/) | Medium |
 | [0342-power-of-four](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0342-power-of-four/) | Easy |
@@ -153,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0043-multiply-strings](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0043-multiply-strings/) | Medium |
 | [0049-group-anagrams](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0049-group-anagrams/) | Medium |
 | [0179-largest-number](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0179-largest-number/) | Medium |
 | [0345-reverse-vowels-of-a-string](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
@@ -218,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0043-multiply-strings](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0043-multiply-strings/) | Medium |
 | [1324-print-words-vertically](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1324-print-words-vertically/) | Medium |
 | [1920-build-array-from-permutation](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1920-build-array-from-permutation/) | Easy |
 | [1929-concatenation-of-array](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1929-concatenation-of-array/) | Easy |
