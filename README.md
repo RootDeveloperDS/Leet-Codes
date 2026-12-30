@@ -144,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0905-sort-array-by-parity](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0912-sort-an-array](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0912-sort-an-array/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1451-rearrange-words-in-a-sentence](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1451-rearrange-words-in-a-sentence/) | Medium |
 | [2165-smallest-value-of-the-rearranged-number](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/2165-smallest-value-of-the-rearranged-number/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3536-maximum-product-of-two-digits](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/3536-maximum-product-of-two-digits/) | Easy |
@@ -159,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0392-is-subsequence/) | Easy |
 | [0709-to-lower-case](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0709-to-lower-case/) | Easy |
 | [1324-print-words-vertically](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1324-print-words-vertically/) | Medium |
+| [1451-rearrange-words-in-a-sentence](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1451-rearrange-words-in-a-sentence/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1662-check-if-two-string-arrays-are-equivalent/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
