@@ -462,4 +462,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0877-stone-game](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0877-stone-game/) | Medium |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1791-find-center-of-star-graph](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1791-find-center-of-star-graph/) | Easy |
 <!---LeetCode Topics End-->
