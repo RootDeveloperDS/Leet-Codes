@@ -162,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0345-reverse-vowels-of-a-string](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0392-is-subsequence](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0392-is-subsequence/) | Easy |
+| [0443-string-compression](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0443-string-compression/) | Medium |
 | [0709-to-lower-case](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0709-to-lower-case/) | Easy |
 | [1324-print-words-vertically](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1324-print-words-vertically/) | Medium |
 | [1451-rearrange-words-in-a-sentence](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1451-rearrange-words-in-a-sentence/) | Medium |
@@ -196,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0345-reverse-vowels-of-a-string](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
 | [0392-is-subsequence](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0392-is-subsequence/) | Easy |
+| [0443-string-compression](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0443-string-compression/) | Medium |
 | [0905-sort-array-by-parity](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0905-sort-array-by-parity/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1768-merge-strings-alternately](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1768-merge-strings-alternately/) | Easy |
