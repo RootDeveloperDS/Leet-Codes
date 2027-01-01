@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1920-build-array-from-permutation](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1920-build-array-from-permutation/) | Easy |
 | [1929-concatenation-of-array](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1929-concatenation-of-array/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2161-partition-array-according-to-given-pivot](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/2455-average-value-of-even-numbers-that-are-divisible-by-three/) | Easy |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
@@ -172,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1796-second-largest-digit-in-a-string](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/RootDeveloperDS/Leet-Codes/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
@@ -316,6 +318,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0912-sort-an-array](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/0912-sort-an-array/) | Medium |
 | [1684-count-the-number-of-consistent-strings](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [1748-sum-of-unique-elements](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1748-sum-of-unique-elements/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Hash Table
@@ -333,6 +336,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1684-count-the-number-of-consistent-strings](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [1748-sum-of-unique-elements](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [1796-second-largest-digit-in-a-string](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3295-report-spam-message](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/3295-report-spam-message/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/RootDeveloperDS/Leet-Codes/tree/main/3842-toggle-light-bulbs/) | Easy |
