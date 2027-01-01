@@ -3,7 +3,9 @@ class Solution:
         ans = [0] * numRows  # empty array.
 
         for row in range(numRows):
-            ans[row] = [0] * (row + 1)  # create empty inside inside row index.
+            # create empty inside inside row index.
+            ans[row] = [0] * (row + 1)  
+            
             for col in range(row + 1):
                 if col == 0 or col == row:
                     # must on the far ends, put 1.
